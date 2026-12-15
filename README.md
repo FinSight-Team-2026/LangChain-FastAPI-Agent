@@ -80,7 +80,7 @@
 
 - **뉴스 감성 분석:** 종목 관련 뉴스의 긍정·중립·부정 감성 통계 및 감성 비교
 
-  <!-- 뉴스 감성 분석 이미지 삽입 -->
+<img width="1174" height="991" alt="image" src="https://github.com/user-attachments/assets/86fcc3de-b1f8-4477-bbc5-d6fe382492bf" />
 
 - **AI 뉴스 요약:** 종목별 주요 뉴스 요약 및 분석 결과 확인
 
