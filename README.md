@@ -54,7 +54,7 @@
 
 ### Database ERD
 
-<!-- ERD 다이어그램 이미지 삽입 -->
+<img width="2274" height="2704" alt="그림25" src="https://github.com/user-attachments/assets/bed086be-8096-4d3a-a23c-257d8efd886c" />
 
 - **사용자 및 관심 종목:** `users`와 `favorites`를 통해 사용자별 관심 종목(`stock_code`) 관리
 - **종목 및 일별 시세:** `stocks`를 기준으로 일별 시세(`stock_prices`) 데이터 관리
