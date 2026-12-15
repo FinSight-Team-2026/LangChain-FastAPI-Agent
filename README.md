@@ -2,7 +2,7 @@
 
 ## 📌 Overview
 
-<img width="800" alt="그림26" src="[https://github.com/user-attachments/assets/d41f6564-3447-4800-94ab-3451f0f0507b](https://github.com/user-attachments/assets/d41f6564-3447-4800-94ab-3451f0f0507b)" />
+<img width="800" alt="그림26" src="https://github.com/user-attachments/assets/d41f6564-3447-4800-94ab-3451f0f0507b" />
 
 주식 종목별 시세와 뉴스 데이터를 수집하고 AI 기반 감성 분석을 통해 투자 정보를 통합 제공하는 웹 기반 주식 투자 지원 플랫폼입니다. 종목별 주가 흐름과 뉴스 감성 분석 결과를 대시보드에서 확인하고, 시장 대비 수익률 및 AI 분석 정보를 비교할 수 있도록 구성했습니다.
 
@@ -40,7 +40,7 @@
 
 ## 🏗️ Architecture
 
-<img width="850" alt="그림24" src="[https://github.com/user-attachments/assets/9716ceba-9bb7-43a9-b650-7321896737b3](https://github.com/user-attachments/assets/9716ceba-9bb7-43a9-b650-7321896737b3)" />
+<img width="850" alt="그림24" src="https://github.com/user-attachments/assets/9716ceba-9bb7-43a9-b650-7321896737b3" />
 
 `React 18` 기반 프론트엔드, `Spring Boot 3.2` 백엔드, `FastAPI` AI 서비스 및 `MySQL 8.0` 데이터베이스로 구성된 구조입니다. 사용자 요청은 REST API를 거쳐 백엔드와 AI 서비스로 전달되며, 시세·뉴스·감성 분석 데이터가 데이터베이스에 저장·조회됩니다.
 
@@ -67,19 +67,24 @@
 메인 대시보드에서 종목별 주가·시장 현황, 뉴스 감성·주가·KOSPI 비교, AI 뉴스 감성 분석, 뉴스 세 줄 요약, AI 투자 가이드를 한눈에 확인할 수 있도록 구성했습니다.
 
 - **메인 대시보드 - 종목별 주가 및 시장 현황:** 오늘의 주식 용어, 주요 5대 핵심 종목(NAVER, 삼성전자, 삼성전기, 현대차, SK하이닉스) 조회, 선택한 종목의 현재가·등락폭·변동률·AI 감성 점수 확인
-  <img width="750" alt="image" src="[https://github.com/user-attachments/assets/404d63a9-2672-4186-81b2-fc0541bc8f53](https://github.com/user-attachments/assets/404d63a9-2672-4186-81b2-fc0541bc8f53)" />
+
+  <img width="750" alt="image" src="https://github.com/user-attachments/assets/404d63a9-2672-4186-81b2-fc0541bc8f53" />
 
 - **메인 대시보드 - 뉴스 감성·주가·KOSPI 비교:** 날짜별 AI 감성 지수 시각화, 종목 주가와 KOSPI 지수 비교, 최근 7일간 추이 및 마우스 오버 상세 수치 확인
-  <img width="750" alt="image" src="[https://github.com/user-attachments/assets/8c2f3802-2b77-418a-ac00-0cb730f5670d](https://github.com/user-attachments/assets/8c2f3802-2b77-418a-ac00-0cb730f5670d)" />
+
+  <img width="750" alt="image" src="https://github.com/user-attachments/assets/8c2f3802-2b77-418a-ac00-0cb730f5670d" />
 
 - **메인 대시보드 - AI뉴스 감성 분석:** 실시간 감성 지수 및 긍정·중립·부정 기사 비율 시각화, 시장 지수 대비 변동 흐름과 AI 안심 방어 가이드 제공
-  <img width="650" alt="image" src="[https://github.com/user-attachments/assets/39449a83-af2c-44a0-9a41-c3735050db28](https://github.com/user-attachments/assets/39449a83-af2c-44a0-9a41-c3735050db28)" />
+
+  <img width="650" alt="image" src="https://github.com/user-attachments/assets/39449a83-af2c-44a0-9a41-c3735050db28" />
 
 - **메인 대시보드 - 뉴스 세 줄 요약:** 실시간 경제·증권 뉴스의 핵심 내용을 3줄 요약으로 제공
-  <img width="650" alt="image" src="[https://github.com/user-attachments/assets/81f1b3a1-040e-444d-8e01-2dc1bbd842b0](https://github.com/user-attachments/assets/81f1b3a1-040e-444d-8e01-2dc1bbd842b0)" />
+
+  <img width="650" alt="image" src="https://github.com/user-attachments/assets/81f1b3a1-040e-444d-8e01-2dc1bbd842b0" />
 
 - **메인 대시보드 - AI뉴스 감성 분석 및 투자 가이드:** AI 최종 분석 결론 및 추천 포지션, 지지선·목표 저항선 등 분할 매수·리스크 관리 가이드 제공
-  <img width="800" alt="image" src="[https://github.com/user-attachments/assets/e6f2632a-d76e-4e1f-9e7f-41f1ebac0df1](https://github.com/user-attachments/assets/e6f2632a-d76e-4e1f-9e7f-41f1ebac0df1)" />
+
+  <img width="800" alt="image" src="https://github.com/user-attachments/assets/e6f2632a-d76e-4e1f-9e7f-41f1ebac0df1" />
 
 ---
 
@@ -120,6 +125,8 @@ python -m uvicorn ai_api:app --reload --host 0.0.0.0 --port 8001
 npm run dev
 npm run lint
 npm run build
+
+---
 
 LangChain-FastAPI-Agent/
 ├── .vscode/
